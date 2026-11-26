@@ -1,2 +1,5 @@
 node_modules/
 *.tgz
+
+# local verification/proof artifacts — never commit, never upload
+.proof/
