@@ -3,7 +3,7 @@
   "version": "0.2.2",
   "description": "Custom /m model picker for pi with favorites pinned above a divider and hide support",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "keywords": [
     "pi-package",
     "pi",
@@ -18,7 +18,8 @@
   },
   "files": [
     "index.ts",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "repository": {
     "type": "git",
