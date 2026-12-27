@@ -4,8 +4,8 @@
 # and every pull request.
 #
 # No dsh CLI here: these are pi-coding-agent extensions. The host closure is
-# the npm-installed @earendil-works/* devDependencies, resolved fresh on
-# every run.
+# the npm-installed @earendil-works/* devDependencies, pinned by
+# package-lock.json (currently 1.12.0) via `npm ci`.
 name: CI
 
 on:
